@@ -1,0 +1,87 @@
+body {
+  font-family: 'Josefin Sans', sans-serif;
+  background-color: #FFFAFB;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+/* Hide scrollbar */
+::-webkit-scrollbar {
+  width: 0px;
+}
+
+/* ---------------- HERO ---------------- */
+
+/* .hero-banner-img {
+  position: absolute;
+  right: 40px;
+  top: 0;
+  width: 700px;
+  height: 900px;
+  margin-top: -330px;
+} */
+
+/* ---------------- EXERCISE CARD ---------------- */
+
+.exercise-card {
+  width: 400px;
+  height: 445px;
+  background: #fff;
+  border-top: 4px solid #FF2625;
+  border-bottom-left-radius: 20px;
+  text-decoration: none;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+  padding-bottom: 10px;
+  transition: 0.3s ease-in-out;
+}
+
+.exercise-card img {
+  height: 326px;
+  object-fit: cover;
+}
+
+.exercise-card:hover {
+  transform: scale(1.05);
+}
+
+/* ---------------- BODY PART CARD ---------------- */
+
+.bodyPart-card {
+  transform: scale(1);
+  transition: 0.3s ease-in-out;
+}
+
+.bodyPart-card:hover {
+  transform: scale(1.1);
+}
+
+/* ---------------- SEARCH BUTTON ---------------- */
+
+.search-btn:hover {
+  color: #FF2625 !important;
+  border: 1px solid #FF2625 !important;
+}
+
+/* ---------------- RESPONSIVE ---------------- */
+
+@media screen and (max-width: 1200px) {
+  .hero-banner-img {
+    display: none;
+  }
+
+  .exercise-card {
+    width: 320px;
+  }
+}
+
+@media screen and (max-width: 400px) {
+  .exercise-card {
+    width: 280px;
+  }
+}
